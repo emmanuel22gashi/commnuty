@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قبيلة الزاندي</title>
+    <link rel="stylesheet" href="style.css"> <!-- ربط ملف CSS -->
+</head>
+<body>
+    <!-- ---------- Header ---------- -->
+    <header>
+        <h1 data-key="home">قبيلة الزاندي</h1>
+        <nav>
+            <ul>
+                <li><a href="#" data-key="home">الرئيسية</a></li>
+                <li><a href="#heritage" data-key="heritage">التراث</a></li>
+                <li><a href="#family" data-key="family">شجرة العائلة</a></li>
+                <li><a href="news.html">الأخبار</a></li>
+                <li><a href="#gallery" data-key="gallery">معرض الصور</a></li>
+                <li><a href="#contact" data-key="contact">اتصل بنا</a></li>
+            </ul>
+        </nav>z
+
+        <!-- Toggle Dark Mode -->
+        <label class="switch">
+            <input type="checkbox" id="modeToggle">
+            <span class="slider"></span>
+        </label>
+        <span id="modeLabel">وضع النهار</span>
+
+        <!-- Language Switcher -->
+        <select id="langSwitcher">
+            <option value="ar">العربية</option>
+            <option value="en">English</option>
+            <option value="fr">Français</option>
+            <option value="znd">Zande</option>
+        </select>
+    </header>
+
+    <!-- ---------- Hero Section ---------- -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 data-key="heroTitle">مرحبًا بكم في قبيلة الزاندي</h2>
+            <p data-key="heroText">نحن نحافظ على التراث والثقافة ونشاركها مع العالم.</p>
+            <button>استكشف المزيد</button>
+        </div>
+    </section>
+
+    <!-- ---------- About Section ---------- -->
+    <section id="about" class="content-section">
+        <h2 data-key="aboutTitle">عن القبيلة</h2>
+        <p data-key="aboutText">تاريخنا العريق وقيمنا الأصيلة تجعلنا فخورين بتراثنا.</p>
+    </section>
+
+    <!-- ---------- Heritage Section ---------- -->
+    <section id="heritage" class="content-section">
+        <h2 data-key="heritage">التراث</h2>
+        <p>نص يصف التراث الثقافي للقبيلة ويمكن تغييره حسب الحاجة.</p>
+    </section>
+
+    <!-- ---------- Family Section ---------- -->
+    <section id="family" class="content-section">
+        <h2 data-key="family">شجرة العائلة</h2>
+        <p>نص يصف شجرة العائلة والأصول.</p>
+    </section>
+
+    <!-- ---------- News Section ---------- -->
+    <section id="news" class="content-section">
+        <h2 data-key="news">الأخبار</h2>
+        <p>أحدث الأخبار والفعاليات الخاصة بالقبيلة.</p>
+    </section>
+
+    <!-- ---------- Gallery Section ---------- -->
+    <section id="gallery" class="content-section gallery">
+        <h2 data-key="gallery">معرض الصور</h2>
+        <img src="https://images.unsplash.com/photo-1549887531-78c0e32f67d6?fit=crop&w=300&q=80" alt="صورة">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?fit=crop&w=300&q=80" alt="صورة">
+        <img src="https://images.unsplash.com/photo-1493244040629-496f6d136cc3?fit=crop&w=300&q=80" alt="صورة">
+    </section>
+
+    <!-- ---------- Contact Section ---------- -->
+    <section id="contact" class="content-section">
+        <h2 data-key="contact">اتصل بنا</h2>
+        <form>
+            <input type="text" placeholder="الاسم">
+            <input type="email" placeholder="البريد الإلكتروني">
+            <textarea rows="5" placeholder="رسالتك"></textarea>
+            <button type="submit">إرسال</button>
+        </form>
+    </section>
+
+    <!-- ---------- Footer ---------- -->
+    <footer>
+        &copy; 2025 قبيلة الزاندي. جميع الحقوق محفوظة.
+    </footer>
+
+    <script src="script.js"></script> <!-- ربط ملف JS -->
+</body>
+</html>
